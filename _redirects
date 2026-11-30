@@ -5,6 +5,10 @@
 /st-kilda/brief          /st-kilda/staff/          301
 /south-melbourne/brief   /south-melbourne/staff/   301
 
+# old /blog address goes to the Journal (Google found /blog/ as a 404)
+/blog                    /south-melbourne/blog/    301
+/blog/                   /south-melbourne/blog/    301
+
 # QR code landing page (any capitalisation, plus a short form)
 /south-melbourne/QR      /south-melbourne/qr/      301
 /south-melbourne/Qr      /south-melbourne/qr/      301
