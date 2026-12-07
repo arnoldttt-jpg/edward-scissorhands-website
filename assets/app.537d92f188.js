@@ -536,7 +536,7 @@ IN MELBOURNE, AU`}},STAFF_DOCS=["conditions","conduct","policies","safety","rost
   <a class="ul" data-go="services" href="#">See services and prices</a>
 </section>`}function vSplit(e){return`
 <section class="split wrap" aria-labelledby="sH">
-  <div>${shop==="st-kilda"?`<h2 class="s" id="sH">Thirty<span style="position:relative;top:-.14em">+</span> years<br>on Carlisle Street</h2>
+  <div>${shop==="st-kilda"?`<h2 class="s" id="sH">Thirty<span style="vertical-align:.1em">+</span> years<br>on Carlisle Street</h2>
     <p class="sub">Step into a relaxed, welcoming barber shop where great cuts, good conversation and modern style come together. Our experienced barbers blend traditional barbering craft with contemporary technique, from precision scissor cuts and classic styles to modern fades, skin fades, tapers and beard trims. No matter the style, every cut is tailored to you and finished with care.</p>
     <p class="sub">Come in, take a seat, relax and leave the rest to us.</p>`:`<h2 class="s" id="sH">Half craft.<br>Half listening.</h2>
     <p class="sub">We take the time to work out what actually suits your hair before the clippers come out, and we'll tell you straight if something won't.</p>`}
