@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# Brand Guide download files (large on purpose)
+Disallow: /images/gold-natural-2048.webp
+Disallow: /images/gold-natural-4096-print.jpg
 
 Sitemap: https://edwardscissorhandsbarber.com.au/sitemap.xml
